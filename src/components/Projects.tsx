@@ -18,21 +18,21 @@ const projects: ProjectItem[] = [
     title: "Real Estate Blue",
     desc: "Contemporary real estate property listing portal with advanced filtering and sleek card layouts.",
     image: "/images/projects/p (9).webp",
-    link: "https://moeezahmad-tech.github.io/my_static_sites/real%20estate%20blue/index.html",
+    link: "https://projects.techkreative.com/real%20estate%20blue/index.html",
     delay: 100,
   },
   {
     title: "Real Estate Prime",
     desc: "Luxury residential and commercial property showcase website with intuitive navigation.",
     image: "/images/projects/p (10).webp",
-    link: "https://moeezahmad-tech.github.io/my_static_sites/real%20Estate/index.html",
+    link: "https://projects.techkreative.com/real%20Estate/index.html",
     delay: 200,
   },
   {
     title: "HypeLink",
     desc: "Bio link aggregating platform with vibrant themes and interactive widgets for creators.",
     image: "/images/projects/p (2).webp",
-    link: "https://moeezahmad-tech.github.io/my_static_sites/HypeLink/index.html",
+    link: "https://projects.techkreative.com/HypeLink/index.html",
     delay: 300,
   },
   {
@@ -48,6 +48,13 @@ const projects: ProjectItem[] = [
     image: "/images/projects/p (4).webp",
     link: "https://akexecutivetravel.co.uk/",
     delay: 500,
+  },
+  {
+    title: "Husnain Umar Portfolio",
+    desc: "Modern demo portfolio website crafted for Husnain Umar with clean layout, responsive design, and clear visual hierarchy.",
+    image: "/images/projects/images (6).webp",
+    link: "https://projects.techkreative.com/husnain_umer/index.html",
+    delay: 600,
   },
 ];
 

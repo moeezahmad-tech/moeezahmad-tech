@@ -32,7 +32,7 @@ const allProjects: ProjectItem[] = [
     categoryLabel: "Web Portal",
     desc: "Contemporary real estate property listing portal with advanced filtering, sleek cards, and responsive property views.",
     image: "/images/projects/p (9).webp",
-    link: "https://moeezahmad-tech.github.io/my_static_sites/real%20estate%20blue/index.html",
+    link: "https://projects.techkreative.com/real%20estate%20blue/index.html",
     tech: ["JavaScript", "HTML5", "CSS3", "UI/UX"],
   },
   {
@@ -41,7 +41,7 @@ const allProjects: ProjectItem[] = [
     categoryLabel: "Commercial Portal",
     desc: "Luxury residential and commercial property showcase with intuitive catalog navigation and high-conversion lead funnels.",
     image: "/images/projects/p (10).webp",
-    link: "https://moeezahmad-tech.github.io/my_static_sites/real%20Estate/index.html",
+    link: "https://projects.techkreative.com/real%20Estate/index.html",
     tech: ["Frontend Architecture", "CSS Grid", "JavaScript"],
   },
   {
@@ -50,7 +50,7 @@ const allProjects: ProjectItem[] = [
     categoryLabel: "Creator Web App",
     desc: "Bio link aggregating platform with vibrant customizable themes, fast loading, and interactive widgets for digital creators.",
     image: "/images/projects/p (2).webp",
-    link: "https://moeezahmad-tech.github.io/my_static_sites/HypeLink/index.html",
+    link: "https://projects.techkreative.com/HypeLink/index.html",
     tech: ["Web App", "Responsive Design", "Personal Branding"],
   },
   {
@@ -70,6 +70,15 @@ const allProjects: ProjectItem[] = [
     image: "/images/projects/p (4).webp",
     link: "https://akexecutivetravel.co.uk/",
     tech: ["Commercial Web", "Responsive", "Enterprise"],
+  },
+  {
+    title: "Husnain Umar Portfolio",
+    category: "portfolios",
+    categoryLabel: "Demo Portfolio",
+    desc: "Modern demo portfolio website crafted for Husnain Umar with clean layout, responsive design, and clear visual hierarchy.",
+    image: "/images/projects/images (6).webp",
+    link: "https://projects.techkreative.com/husnain_umer/index.html",
+    tech: ["Portfolio UI", "Responsive Design", "Frontend"],
   },
 ];
 
