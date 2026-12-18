@@ -1,4 +1,4 @@
-interface TimelineItem {
+﻿interface TimelineItem {
   company: string;
   date: string;
   role: string;
@@ -10,7 +10,7 @@ const experiences: TimelineItem[] = [
   {
     company: "SolnetInfo",
     date: "July 2026 – Present",
-    role: "Software Engineer Intern",
+    role: "Software Engineer",
     desc: "Contributing to enterprise production software and high-impact AI systems at SolnetInfo, including WaqtAI (WhatsApp-first AI operating system) and Hisaab AI (AI-native tax intelligence platform), focusing on agentic architectures, system reliability, and scale.",
     hasLine: true,
   },

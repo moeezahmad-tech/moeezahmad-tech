@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -42,7 +42,7 @@ export default function Hero() {
             <div className="portrait-img-wrapper">
               <img
                 src="/images/me.png"
-                alt="Moeez Ahmad - Full-Stack AI Engineer & Software Engineer Intern"
+                alt="Moeez Ahmad - Full-Stack AI Engineer & Software Engineer"
               />
             </div>
 
@@ -75,7 +75,7 @@ export default function Hero() {
               <div className="hero-role-pill-item">
                 <i className="bi bi-briefcase-fill" style={{ color: "var(--primary-blue)" }}></i>
                 <div>
-                  <strong>Software Engineer Intern</strong>
+                  <strong>Software Engineer</strong>
                   <span>@ SolnetInfo</span>
                 </div>
               </div>
@@ -112,7 +112,7 @@ export default function Hero() {
           <i className="bi bi-rocket-takeoff"></i> Co-Founder &amp; CEO @ TechKreative
         </a>
         <div className="trust-item">
-          <i className="bi bi-building-gear"></i> Software Engineer Intern @ SolnetInfo
+          <i className="bi bi-building-gear"></i> Software Engineer @ SolnetInfo
         </div>
         <a
           href="https://colormagic.techkreative.com/open-source.html"

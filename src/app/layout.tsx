@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Outfit } from "next/font/google";
 import "./globals.css";
 import JsonLd from "@/components/seo/JsonLd";
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: "%s | Moeez Ahmad",
   },
   description:
-    "Moeez Ahmad is a Full-Stack AI Engineer, Software Engineer Intern at SolnetInfo, and Co-Founder/CEO of TechKreative. Building scalable websites, AI-powered tools, and digital growth systems.",
+    "Moeez Ahmad is a Full-Stack AI Engineer, Software Engineer at SolnetInfo, and Co-Founder/CEO of TechKreative. Building scalable websites, AI-powered tools, and digital growth systems.",
   applicationName: "Moeez Ahmad Portfolio",
   keywords: [
     "Moeez Ahmad",

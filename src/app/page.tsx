@@ -7,6 +7,7 @@ import Capabilities from "@/components/Capabilities";
 import Projects from "@/components/Projects";
 import Courses from "@/components/Courses";
 import Testimonials from "@/components/Testimonials";
+import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import AosInit from "@/components/AosInit";
@@ -53,6 +54,7 @@ export default function Home() {
 
         <Courses />
         <Testimonials />
+        <FAQ />
         <Contact />
       </main>
       <Footer />

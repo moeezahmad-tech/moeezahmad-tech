@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 const socialLinks = [
   {
@@ -67,7 +67,7 @@ export default function Footer() {
       </div>
 
       <p>
-        Copyright &copy; 2026 Moeez Ahmad &bull; Software Engineer Intern @ SolnetInfo &bull; Co-Founder &amp; CEO @ TechKreative &bull; All rights reserved.
+        Copyright &copy; 2026 Moeez Ahmad &bull; Software Engineer @ SolnetInfo &bull; Co-Founder &amp; CEO @ TechKreative &bull; All rights reserved.
       </p>
     </footer>
   );

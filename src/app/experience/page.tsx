@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -8,14 +8,14 @@ import Courses from "@/components/Courses";
 export const metadata: Metadata = {
   title: "Experience & Leadership",
   description:
-    "Explore Moeez Ahmad's roles: Software Engineer Intern at SolnetInfo (contributing to WaqtAI & Hisaab AI), Co-Founder & CEO of TechKreative, freelance development, and tech education.",
+    "Explore Moeez Ahmad's roles: Software Engineer at SolnetInfo (contributing to WaqtAI & Hisaab AI), Co-Founder & CEO of TechKreative, freelance development, and tech education.",
   alternates: {
     canonical: "/experience",
   },
   openGraph: {
     title: "Experience & Leadership | Moeez Ahmad",
     description:
-      "Software Engineer Intern at SolnetInfo, Co-Founder & CEO of TechKreative, and full-stack AI creator.",
+      "Software Engineer at SolnetInfo, Co-Founder & CEO of TechKreative, and full-stack AI creator.",
     url: "/experience",
     type: "profile",
     images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     creator: "@moeezahmad_tech",
     title: "Experience & Leadership | Moeez Ahmad",
     description:
-      "Software Engineer Intern at SolnetInfo and CEO of TechKreative.",
+      "Software Engineer at SolnetInfo and CEO of TechKreative.",
     images: [
       {
         url: "/images/me.png",
@@ -124,7 +124,7 @@ export default function ExperiencePage() {
               >
                 <div>
                   <h2 style={{ fontSize: "1.45rem", marginBottom: "4px" }}>
-                    Software Engineer Intern <span style={{ color: "var(--primary-blue)" }}>@ SolnetInfo</span>
+                    Software Engineer <span style={{ color: "var(--primary-blue)" }}>@ SolnetInfo</span>
                   </h2>
                   <span style={{ fontSize: "0.9rem", color: "var(--text-muted)" }}>
                     <i className="bi bi-calendar3"></i> July 2026 – Present &bull;{" "}

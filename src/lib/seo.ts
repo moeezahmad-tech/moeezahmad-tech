@@ -30,44 +30,38 @@ export function generateBreadcrumbSchema(items: BreadcrumbItem[]) {
 }
 
 export function generatePersonSchema() {
-  const baseUrl = getBaseUrl();
   return {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": `${baseUrl}/#person`,
     name: "Moeez Ahmad",
-    alternateName: "Moeez",
-    jobTitle: "Full-Stack AI Engineer & Software Engineer Intern",
+    jobTitle: "Full-Stack AI Engineer",
     description:
-      "Full-Stack AI Engineer, Software Engineer Intern at SolnetInfo, and Co-Founder/CEO of TechKreative. Turning ideas into reliable, scalable, and user-focused digital solutions.",
-    url: baseUrl,
-    image: `${baseUrl}/images/me.png`,
+      "Full-Stack AI Engineer and CEO of TechKreative in Lahore, Pakistan. Builds scalable websites, AI-powered tools, and automation systems.",
+    url: "https://moeezahmad.techkreative.com/",
+    image: "https://moeezahmad.techkreative.com/images/me.png",
+    worksFor: {
+      "@type": "Organization",
+      name: "TechKreative",
+      url: "https://techkreative.com/",
+    },
     alumniOf: {
-      "@type": "CollegeOrUniversity",
+      "@type": "EducationalOrganization",
       name: "University of Engineering and Technology, Lahore",
     },
-    worksFor: [
-      {
-        "@type": "Organization",
-        name: "SolnetInfo",
-        url: "https://www.solnetinfo.com/",
-      },
-      {
-        "@type": "Organization",
-        name: "TechKreative",
-        url: "https://www.techkreative.com/",
-      },
+    knowsAbout: [
+      "Full-Stack Development",
+      "AI Engineering",
+      "Automation Systems",
+      "Next.js",
+      "SEO",
     ],
     sameAs: [
-      "https://github.com/moeezahmad-tech",
       "https://www.linkedin.com/in/moeezahmad-tech/",
+      "https://github.com/moeezahmad-tech",
       "https://www.youtube.com/@moeezahmad.techkreative",
       "https://www.instagram.com/moeezahmad.tech/",
       "https://www.facebook.com/moeezahmad.tech",
-      "https://twitter.com/moeezahmad_tech",
-      "https://wa.me/923266037125",
-      "https://colormagic.techkreative.com/open-source.html",
-      "https://www.techkreative.com/",
+      "https://www.tiktok.com/@moeezahmad.tech",
     ],
   };
 }

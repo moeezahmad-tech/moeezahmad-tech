@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,7 +7,7 @@ import AosInit from "@/components/AosInit";
 export const metadata: Metadata = {
   title: "About Me — Career, Education & Story",
   description:
-    "Learn about Moeez Ahmad: Full-Stack AI Engineer, Software Engineer Intern at SolnetInfo, Co-Founder & CEO of TechKreative, education at UET Lahore, and core engineering philosophies.",
+    "Learn about Moeez Ahmad: Full-Stack AI Engineer, Software Engineer at SolnetInfo, Co-Founder & CEO of TechKreative, education at UET Lahore, and core engineering philosophies.",
   alternates: {
     canonical: "/about",
   },
@@ -192,7 +192,7 @@ export default function AboutPage() {
           <span className="section-pill-tag">About Me</span>
           <h1>Moeez Ahmad</h1>
           <p>
-            Full-Stack AI Engineer, Software Engineer Intern @ SolnetInfo, and Co-Founder/CEO @ TechKreative.
+            Full-Stack AI Engineer, Software Engineer @ SolnetInfo, and Co-Founder/CEO @ TechKreative.
             Turning ideas into reliable, scalable, and user-focused digital solutions.
           </p>
         </section>
@@ -222,7 +222,7 @@ export default function AboutPage() {
           <div className="about-card-box" data-aos="fade-right">
             <h2>Professional Story</h2>
             <p>
-              I’m <strong>Moeez Ahmad</strong>, a Full-Stack AI Engineer, Software Engineer Intern, and Co-Founder of
+              I’m <strong>Moeez Ahmad</strong>, a Full-Stack AI Engineer, Software Engineer, and Co-Founder of
               TechKreative, based in Lahore, Pakistan. My work sits at the intersection of software engineering and
               artificial intelligence. I build websites, AI-powered tools, and SEO-driven solutions that help businesses
               establish a stronger digital presence and reach the right audience.
@@ -276,7 +276,7 @@ export default function AboutPage() {
                 </tr>
                 <tr>
                   <td className="label-cell">Current Role</td>
-                  <td className="val-cell">Software Engineer Intern, SolnetInfo</td>
+                  <td className="val-cell">Software Engineer, SolnetInfo</td>
                 </tr>
                 <tr>
                   <td className="label-cell">Founder Role</td>

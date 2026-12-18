@@ -1,4 +1,4 @@
-export interface CaseStudy {
+﻿export interface CaseStudy {
   slug: string;
   title: string;
   shortDesc: string;
@@ -53,7 +53,7 @@ export const caseStudies: CaseStudy[] = [
       "Enterprise AI operating system powering service businesses with conversational WhatsApp scheduling, automated reminders, bookings, and payment follow-ups.",
     category: "Enterprise AI & Operations",
     clientOrOrg: "SolnetInfo Production",
-    role: "Software Engineer Intern",
+    role: "Software Engineer",
     timeline: "2026 – Present",
     techStack: ["Node.js", "TypeScript", "WhatsApp Cloud API", "AI Agents", "Web Control Plane"],
     overview:
@@ -79,7 +79,7 @@ export const caseStudies: CaseStudy[] = [
       "AI-native Pakistani (FBR / IRIS) and cross-border tax platform pairing deterministic tax calculation engines with real-time multi-agent RAG streaming.",
     category: "Agentic AI & Regulatory Tech",
     clientOrOrg: "SolnetInfo Production",
-    role: "Software Engineer Intern",
+    role: "Software Engineer",
     timeline: "2026 – Present",
     techStack: ["React", "TypeScript", "Anthropic Claude", "Edge Functions (SSE)", "RAG Engine", "Tailwind CSS"],
     overview:
