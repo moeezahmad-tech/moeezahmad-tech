@@ -163,11 +163,12 @@ export default function Courses() {
             <i className="bi bi-youtube"></i>
           </div>
           <div>
+            <span className="yt-strip-eyebrow">YouTube channel</span>
             <h4>
-              Moeez Ahmad — TechKreative YouTube Channel
+              Moeez Ahmad — <span style={{ whiteSpace: "nowrap" }}>TechKreative
               <span className="verified-badge" title="Verified Creator">
                 <i className="bi bi-patch-check-fill"></i>
-              </span>
+              </span></span>
             </h4>
             <p>
               Subscribe for in-depth web development tutorials, coding walkthroughs, and practical guides.

@@ -174,10 +174,18 @@ export default function Hero() {
           rel="noopener noreferrer"
           className="trust-item"
         >
-          <i className="bi bi-rocket-takeoff"></i> Lead Developer @ TechKreative
+          <i className="bi bi-rocket-takeoff"></i>
+          <span>
+            <strong>Lead Developer</strong>
+            <small>TechKreative</small>
+          </span>
         </a>
         <div className="trust-item">
-          <i className="bi bi-building-gear"></i> Software Engineer @ SolnetInfo
+          <i className="bi bi-building-gear"></i>
+          <span>
+            <strong>Software Engineer</strong>
+            <small>SolnetInfo</small>
+          </span>
         </div>
         <a
           href="https://colormagic.techkreative.com/open-source.html"
@@ -185,10 +193,18 @@ export default function Hero() {
           rel="noopener noreferrer"
           className="trust-item"
         >
-          <i className="bi bi-palette2"></i> Color Magic
+          <i className="bi bi-palette2"></i>
+          <span>
+            <strong>Color Magic</strong>
+            <small>Open-source tool</small>
+          </span>
         </a>
         <div className="trust-item">
-          <i className="bi bi-mortarboard-fill"></i> UET Lahore
+          <i className="bi bi-mortarboard-fill"></i>
+          <span>
+            <strong>UET Lahore</strong>
+            <small>Education</small>
+          </span>
         </div>
       </section>
 
