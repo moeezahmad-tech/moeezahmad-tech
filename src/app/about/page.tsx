@@ -2,17 +2,16 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AosInit from "@/components/AosInit";
 
 export const metadata: Metadata = {
   title: "About Me — Career, Education & Story",
   description:
-    "Learn about Moeez Ahmad: Full-Stack AI Engineer, Software Engineer at SolnetInfo, Co-Founder & CEO of TechKreative, education at UET Lahore, and core engineering philosophies.",
+    "Learn about Moeez Ahmad: Full-Stack AI Engineer, Software Engineer at SolnetInfo, Lead Developer at TechKreative, education at UET Lahore, and core engineering philosophies.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Moeez Ahmad | Full-Stack AI Engineer & CEO",
+    title: "About Moeez Ahmad | Full-Stack AI & Software Engineer",
     description:
       "Career trajectory, computer science education at UET Lahore, certifications, and technical proficiencies.",
     url: "/about",
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@moeezahmad_tech",
     creator: "@moeezahmad_tech",
-    title: "About Moeez Ahmad | Full-Stack AI Engineer & CEO",
+    title: "About Moeez Ahmad | Full-Stack AI & Software Engineer",
     description:
       "Career trajectory, education, certifications, and engineering philosophy.",
     images: [
@@ -69,9 +68,9 @@ const storyArc = [
   },
   {
     step: "04",
-    title: "Agency Founder & CEO",
+    title: "Agency Lead Developer",
     subtitle: "TechKreative",
-    desc: "Co-founded TechKreative with Tayyaba Khan, scaling an 8-member multidisciplinary team delivering web, AI, SEO, and branding.",
+    desc: "Leading technology at TechKreative within an 8-member multidisciplinary team delivering web, AI, SEO, and branding.",
     icon: "bi-rocket-takeoff-fill",
   },
   {
@@ -171,7 +170,7 @@ const skillCategories = [
   {
     title: "Agency & Product Leadership",
     icon: "bi-rocket-takeoff-fill",
-    skills: ["Co-Founder & CEO", "Ideation to Launch", "Quality Management", "8-Member Team Lead", "Client Consulting", "Product Roadmaps"],
+    skills: ["Technical Leadership", "Ideation to Launch", "Quality Management", "8-Member Team Lead", "Client Consulting", "Product Roadmaps"],
   },
   {
     title: "Digital Growth & Branding",
@@ -183,7 +182,6 @@ const skillCategories = [
 export default function AboutPage() {
   return (
     <div className="site-wrapper">
-      <AosInit />
       <Navbar />
 
       <main>
@@ -192,7 +190,7 @@ export default function AboutPage() {
           <span className="section-pill-tag">About Me</span>
           <h1>Moeez Ahmad</h1>
           <p>
-            Full-Stack AI Engineer, Software Engineer @ SolnetInfo, and Co-Founder/CEO @ TechKreative.
+            Full-Stack AI Engineer, Software Engineer @ SolnetInfo, and Lead Developer @ TechKreative.
             Turning ideas into reliable, scalable, and user-focused digital solutions.
           </p>
         </section>
@@ -222,7 +220,7 @@ export default function AboutPage() {
           <div className="about-card-box" data-aos="fade-right">
             <h2>Professional Story</h2>
             <p>
-              I’m <strong>Moeez Ahmad</strong>, a Full-Stack AI Engineer, Software Engineer, and Co-Founder of
+              I’m <strong>Moeez Ahmad</strong>, a Full-Stack AI Engineer, Software Engineer, and Lead Developer at
               TechKreative, based in Lahore, Pakistan. My work sits at the intersection of software engineering and
               artificial intelligence. I build websites, AI-powered tools, and SEO-driven solutions that help businesses
               establish a stronger digital presence and reach the right audience.
@@ -234,7 +232,7 @@ export default function AboutPage() {
               reliable, and scalable.
             </p>
             <p>
-              As the Co-Founder of <strong>TechKreative</strong>, I help businesses access high-quality web, AI, design,
+              As Lead Developer at <strong>TechKreative</strong>, I help businesses access high-quality web, AI, design,
               and growth services. TechKreative combines website development, SEO, LinkedIn growth, social-media management,
               graphic design, and video editing into one complete digital partner.
             </p>
@@ -279,8 +277,8 @@ export default function AboutPage() {
                   <td className="val-cell">Software Engineer, SolnetInfo</td>
                 </tr>
                 <tr>
-                  <td className="label-cell">Founder Role</td>
-                  <td className="val-cell">Co-Founder &amp; CEO, TechKreative</td>
+                  <td className="label-cell">Agency Role</td>
+                  <td className="val-cell">Lead Developer, TechKreative</td>
                 </tr>
                 <tr>
                   <td className="label-cell">Primary Focus</td>

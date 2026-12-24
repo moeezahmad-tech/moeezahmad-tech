@@ -78,7 +78,7 @@ export default function Courses() {
       {/* Featured Masterclass Hero Card */}
       <div className="course-featured-hero" data-aos="fade-up" data-aos-delay="100">
         <div className="course-featured-media">
-          <img src={featuredCourse.img} alt={featuredCourse.title} />
+          <img loading="lazy" decoding="async" src={featuredCourse.img} alt={featuredCourse.title} />
           <div className="course-play-overlay">
             <i className="bi bi-play-circle-fill"></i>
           </div>
@@ -124,12 +124,12 @@ export default function Courses() {
         {subCourses.map((course, idx) => (
           <div
             key={course.id}
-            className="course-card-modern"
-            data-aos="fade-up"
+            className="course-card-modern tilt"
+            data-aos="pop-up"
             data-aos-delay={150 + idx * 80}
           >
             <div className="course-thumbnail-holder">
-              <img src={course.img} alt={course.title} />
+              <img loading="lazy" decoding="async" src={course.img} alt={course.title} />
               <div className="course-play-overlay">
                 <i className="bi bi-play-circle-fill"></i>
               </div>

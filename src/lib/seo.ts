@@ -36,7 +36,7 @@ export function generatePersonSchema() {
     name: "Moeez Ahmad",
     jobTitle: "Full-Stack AI Engineer",
     description:
-      "Full-Stack AI Engineer and CEO of TechKreative in Lahore, Pakistan. Builds scalable websites, AI-powered tools, and automation systems.",
+      "Full-Stack AI Engineer and Lead Developer at TechKreative in Lahore, Pakistan. Builds scalable websites, AI-powered tools, and automation systems.",
     url: "https://moeezahmad.techkreative.com/",
     image: "https://moeezahmad.techkreative.com/images/me.png",
     worksFor: {
@@ -75,7 +75,7 @@ export function generateWebSiteSchema() {
     url: baseUrl,
     name: "Moeez Ahmad — Portfolio",
     description:
-      "Official portfolio of Moeez Ahmad — Full-Stack AI Engineer and CEO of TechKreative.",
+      "Official portfolio of Moeez Ahmad — Full-Stack AI Engineer and Lead Developer at TechKreative.",
     publisher: {
       "@id": `${baseUrl}/#person`,
     },
@@ -90,16 +90,6 @@ export function generateOrganizationSchema() {
     name: "TechKreative",
     url: "https://www.techkreative.com/",
     logo: "https://www.techkreative.com/images/logo.png",
-    founders: [
-      {
-        "@type": "Person",
-        name: "Tayyaba Khan",
-      },
-      {
-        "@type": "Person",
-        name: "Moeez Ahmad",
-      },
-    ],
     numberOfEmployees: {
       "@type": "QuantitativeValue",
       value: 8,

@@ -17,7 +17,7 @@ const experiences: TimelineItem[] = [
   {
     company: "TechKreative",
     date: "June 2025 – Present",
-    role: "Co-Founder & CEO",
+    role: "Lead Developer",
     desc: "Spearheading product and technology direction at TechKreative. Leading an 8-member multidisciplinary team delivering bespoke full-stack web applications, AI integrations, scalable user interfaces, and brand-focused digital experiences with 200+ projects completed.",
     hasLine: true,
   },

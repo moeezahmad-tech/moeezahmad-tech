@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AosInit from "@/components/AosInit";
 import JsonLd from "@/components/seo/JsonLd";
 import { caseStudies, getCaseStudyBySlug } from "@/lib/projects-data";
 import { getBaseUrl, generateBreadcrumbSchema } from "@/lib/seo";
@@ -114,7 +113,6 @@ export default async function ProjectCaseStudyPage({ params }: PageProps) {
   return (
     <div className="site-wrapper">
       <JsonLd data={[breadcrumbs, articleSchema]} />
-      <AosInit />
       <Navbar />
 
       <main>

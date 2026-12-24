@@ -3,8 +3,8 @@ export default function FeaturedProject() {
     <section className="featured-project-section" data-aos="fade-up">
       <div className="featured-project-card">
         <div className="featured-project-media">
-          <img
-            src="/images/colormagic-logo.png"
+          <img loading="lazy" decoding="async"
+            src="/images/colormagic-logo.webp"
             alt="Color Magic - Color Palette Explorer"
           />
         </div>
@@ -12,8 +12,8 @@ export default function FeaturedProject() {
           <span className="featured-badge">Featured Open-Source Product</span>
           <h3>Color Magic</h3>
           <p>
-            An open-source professional color-palette generator and explorer founded by TechKreative,
-            with Moeez Ahmad as Founder and Lead Developer. Features 150+ curated palettes, hex-to-color-name
+            An open-source professional color-palette generator and explorer by TechKreative,
+            with Moeez Ahmad as Lead Developer. Features 150+ curated palettes, hex-to-color-name
             identification, and 5-color harmony schemes based on color theory (Mono, Contrast, Triad, Tetrad, Analogic).
             Built with 100% privacy-friendly client-side calculations and zero external API dependencies.
           </p>

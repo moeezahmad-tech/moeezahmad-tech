@@ -1,11 +1,9 @@
 @import "bootstrap-icons/font/bootstrap-icons.css";
-@import "aos/dist/aos.css";
 /* ==========================================================================
    Moeez Ahmad Portfolio - Index2 Stylesheet (Light Mode / Unique Design)
    Matches the Modern Curve & Dark Service Box Portfolio Aesthetic
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
 
 :root {
   --primary-blue: #006eda;
@@ -148,7 +146,7 @@ img {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-blue), #3b82f6);
+  background: linear-gradient(135deg, var(--primary-blue), #0056b3);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -430,7 +428,7 @@ img {
   transform: translateX(-50%);
   width: min(540px, 90vw);
   height: 380px;
-  background: linear-gradient(180deg, var(--primary-blue) 0%, #004b99 100%);
+  background: linear-gradient(180deg, var(--primary-blue) 0%, #0056b3 100%);
   border-top-left-radius: 270px;
   border-top-right-radius: 270px;
   border-bottom-left-radius: 0;
@@ -1022,7 +1020,7 @@ img {
 .featured-project-media img {
   width: 100%;
   max-width: 380px;
-  filter: drop-shadow(0 12px 30px rgba(43, 0, 255, 0.38));
+  filter: drop-shadow(0 12px 30px rgba(0, 110, 218, 0.38));
   transition: transform 0.4s ease, filter 0.4s ease;
 }
 
@@ -1036,7 +1034,7 @@ img {
   padding: 4px 14px;
   background: rgba(0, 110, 218, 0.2);
   border: 1px solid rgba(0, 110, 218, 0.4);
-  color: #60a5fa;
+  color: #006eda;
   border-radius: var(--radius-pill);
   font-size: 0.8rem;
   font-weight: 700;
@@ -1404,7 +1402,7 @@ img {
    ========================================================================== */
 .contact-section {
   background: radial-gradient(circle at 15% 25%, rgba(0, 110, 218, 0.18) 0%, transparent 50%),
-              radial-gradient(circle at 85% 85%, rgba(14, 165, 233, 0.12) 0%, transparent 50%),
+              radial-gradient(circle at 85% 85%, rgba(0, 110, 218, 0.12) 0%, transparent 50%),
               linear-gradient(145deg, #0b0f19 0%, #111827 50%, #161e2e 100%);
   border-radius: var(--radius-lg);
   padding: 60px 48px;
@@ -1427,7 +1425,7 @@ img {
   display: inline-block;
   padding: 4px 16px;
   background: rgba(0, 110, 218, 0.25);
-  color: #60a5fa;
+  color: #006eda;
   border-radius: var(--radius-pill);
   font-size: 0.85rem;
   font-weight: 700;
@@ -1543,7 +1541,7 @@ img {
 }
 
 .form-submit-btn {
-  background: linear-gradient(135deg, var(--primary-blue) 0%, #0052a3 100%);
+  background: linear-gradient(135deg, var(--primary-blue) 0%, #0056b3 100%);
   color: #ffffff;
   padding: 15px 32px;
   border-radius: var(--radius-pill);
@@ -1561,7 +1559,7 @@ img {
 }
 
 .form-submit-btn:hover {
-  background: linear-gradient(135deg, #007cf5 0%, var(--primary-blue) 100%);
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-hover) 100%);
   transform: translateY(-2px);
   box-shadow: 0 12px 30px rgba(0, 110, 218, 0.5);
 }
@@ -1626,7 +1624,7 @@ img {
   color: #ffffff;
   border-color: var(--primary-blue);
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(11, 99, 229, 0.25);
+  box-shadow: 0 6px 16px rgba(0, 110, 218, 0.25);
 }
 
 .site-footer p {
@@ -1695,7 +1693,7 @@ img {
     transform: translateX(-50%);
     width: min(320px, 86vw);
     height: 280px;
-    background: linear-gradient(180deg, var(--primary-blue) 0%, #004b99 100%);
+    background: linear-gradient(180deg, var(--primary-blue) 0%, #0056b3 100%);
     border-top-left-radius: 160px;
     border-top-right-radius: 160px;
     border-bottom-left-radius: 20px;
@@ -2062,7 +2060,7 @@ img {
 
 .role-pill.dark {
   background: #1e293b;
-  color: #93c5fd;
+  color: #ffffff;
   border-color: rgba(255, 255, 255, 0.1);
 }
 
@@ -2220,7 +2218,7 @@ img {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-blue), #3b82f6);
+  background: linear-gradient(135deg, var(--primary-blue), #0056b3);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.9rem;
@@ -2869,7 +2867,7 @@ img {
 }
 
 .verified-badge {
-  color: #38bdf8;
+  color: #006eda;
   font-size: 1rem;
 }
 
@@ -3094,7 +3092,7 @@ img {
 }
 
 .text-gradient-blue {
-  background: linear-gradient(135deg, #60a5fa 0%, #38bdf8 100%);
+  background: linear-gradient(135deg, #006eda 0%, #0056b3 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -3129,7 +3127,7 @@ img {
 
 .contact-mini-card.hover-lift:hover {
   background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(96, 165, 250, 0.3);
+  border-color: rgba(0, 110, 218, 0.3);
   transform: translateX(4px);
 }
 
@@ -3145,8 +3143,8 @@ img {
 }
 
 .email-icon {
-  background: rgba(96, 165, 250, 0.15);
-  color: #60a5fa;
+  background: rgba(0, 110, 218, 0.15);
+  color: #006eda;
 }
 
 .whatsapp-icon {
@@ -3254,8 +3252,8 @@ img {
 .form-sub-badge {
   font-size: 0.8rem;
   font-weight: 600;
-  color: #38bdf8;
-  background: rgba(56, 189, 248, 0.12);
+  color: #006eda;
+  background: rgba(0, 110, 218, 0.12);
   padding: 4px 12px;
   border-radius: var(--radius-pill);
   display: inline-flex;
@@ -3280,7 +3278,7 @@ img {
 }
 
 .form-field-label i {
-  color: #60a5fa;
+  color: #006eda;
 }
 
 /* Service Selection Chips */
@@ -3308,13 +3306,13 @@ img {
 
 .service-chip-btn:hover {
   background: rgba(255, 255, 255, 0.09);
-  border-color: rgba(96, 165, 250, 0.4);
+  border-color: rgba(0, 110, 218, 0.4);
   color: #ffffff;
 }
 
 .service-chip-btn.active {
-  background: linear-gradient(135deg, var(--primary-blue), #2563eb);
-  border-color: #60a5fa;
+  background: linear-gradient(135deg, var(--primary-blue), #0056b3);
+  border-color: #006eda;
   color: #ffffff;
   font-weight: 600;
   box-shadow: 0 4px 14px rgba(0, 110, 218, 0.35);
@@ -3352,7 +3350,7 @@ img {
 .budget-chip-btn.active {
   background: var(--primary-blue);
   color: #ffffff;
-  border-color: #60a5fa;
+  border-color: #006eda;
   box-shadow: 0 3px 12px rgba(0, 110, 218, 0.3);
 }
 
@@ -3385,7 +3383,7 @@ img {
 }
 
 .form-submit-btn-glow {
-  background: linear-gradient(135deg, var(--primary-blue) 0%, #1d4ed8 100%);
+  background: linear-gradient(135deg, var(--primary-blue) 0%, #0056b3 100%);
   color: #ffffff;
   padding: 14px 28px;
   border-radius: var(--radius-pill);
@@ -3405,7 +3403,7 @@ img {
 .form-submit-btn-glow:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 28px rgba(0, 110, 218, 0.6);
-  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  background: linear-gradient(135deg, #0056b3 0%, #00438a 100%);
 }
 
 .form-submit-btn-glow:hover i {
@@ -3770,9 +3768,9 @@ img {
 }
 
 .contact-light-theme .form-sub-badge {
-  background: #eff6ff !important;
-  color: #2563eb !important;
-  border: 1px solid #bfdbfe !important;
+  background: #e8f3ff !important;
+  color: #0056b3 !important;
+  border: 1px solid #b3d4f5 !important;
 }
 
 .contact-light-theme .form-field-label {
@@ -3796,7 +3794,7 @@ img {
 }
 
 .contact-light-theme .service-chip-btn.active {
-  background: linear-gradient(135deg, var(--primary-blue), #2563eb) !important;
+  background: linear-gradient(135deg, var(--primary-blue), #0056b3) !important;
   border-color: var(--primary-blue) !important;
   color: #ffffff !important;
   box-shadow: 0 4px 14px rgba(0, 110, 218, 0.25) !important;

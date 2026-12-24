@@ -1,7 +1,9 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Outfit } from "next/font/google";
 import "./globals.css";
+import "./enhancements.css";
 import JsonLd from "@/components/seo/JsonLd";
+import MotionInit from "@/components/MotionInit";
 import {
   getBaseUrl,
   generatePersonSchema,
@@ -12,14 +14,14 @@ import {
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-plus-jakarta-sans",
-  weight: ["300", "400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
 const outfit = Outfit({
   subsets: ["latin"],
   variable: "--font-outfit",
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["500", "600", "700", "800"],
   display: "swap",
 });
 
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s | Moeez Ahmad",
   },
   description:
-    "Moeez Ahmad is a Full-Stack AI Engineer, Software Engineer at SolnetInfo, and Co-Founder/CEO of TechKreative. Building scalable websites, AI-powered tools, and digital growth systems.",
+    "Moeez Ahmad is a Full-Stack AI Engineer, Software Engineer at SolnetInfo, and Lead Developer at TechKreative. Building scalable websites, AI-powered tools, and digital growth systems.",
   applicationName: "Moeez Ahmad Portfolio",
   keywords: [
     "Moeez Ahmad",
@@ -137,9 +139,25 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        {/* Enables scroll-reveal styles before first paint; skipped without JS. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "document.documentElement.classList.add('js-motion')",
+          }}
+        />
         <JsonLd data={rootJsonLd} />
       </head>
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        {/* Soft animated colour wash behind every page */}
+        <div className="page-aurora" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        {children}
+        <MotionInit />
+      </body>
     </html>
   );
 }

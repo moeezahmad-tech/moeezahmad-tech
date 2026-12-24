@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AosInit from "@/components/AosInit";
 import Testimonials from "@/components/Testimonials";
 
 export const metadata: Metadata = {
@@ -165,7 +164,6 @@ const processSteps = [
 export default function ServicesPage() {
   return (
     <div className="site-wrapper">
-      <AosInit />
       <Navbar />
 
       <main>

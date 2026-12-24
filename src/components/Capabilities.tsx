@@ -28,7 +28,7 @@ export default function Capabilities() {
       </div>
 
       <div className="capabilities-visual">
-        <img src="/images/work.webp" alt="Work showcase illustration" />
+        <img loading="lazy" decoding="async" src="/images/work.webp" alt="Work showcase illustration" />
       </div>
     </section>
   );

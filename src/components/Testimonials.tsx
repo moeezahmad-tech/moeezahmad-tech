@@ -69,12 +69,12 @@ export default function Testimonials() {
       </div>
 
       <div className="testimonials-grid">
-        {testimonials.map((item) => (
+        {testimonials.map((item, idx) => (
           <div
             key={item.name}
-            className="testimonial-card-modern"
-            data-aos="fade-up"
-            data-aos-delay={item.delay}
+            className="testimonial-card-modern spotlight"
+            data-aos="pop-up"
+            data-aos-delay={(idx % 3) * 120}
           >
             <div>
               <div className="testimonial-card-top-row">
@@ -93,7 +93,7 @@ export default function Testimonials() {
             </div>
 
             <div className="testimonial-author">
-              <img
+              <img loading="lazy" decoding="async"
                 src={item.avatar}
                 alt={item.name}
                 className="testimonial-avatar"

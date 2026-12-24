@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AosInit from "@/components/AosInit";
 
 interface ProjectItem {
   title: string;
@@ -137,7 +136,6 @@ export default function ProjectsView() {
 
   return (
     <div className="site-wrapper">
-      <AosInit />
       <Navbar />
 
       <main>
@@ -312,7 +310,7 @@ export default function ProjectsView() {
 
             <div className="case-study-meta-row">
               <span className="case-study-meta-tag">
-                <i className="bi bi-person-fill"></i> <b>Role:</b> Founder &amp; Lead Developer
+                <i className="bi bi-person-fill"></i> <b>Role:</b> Lead Developer
               </span>
               <span className="case-study-meta-tag">
                 <i className="bi bi-building"></i> <b>Initiative:</b> TechKreative
@@ -423,7 +421,7 @@ export default function ProjectsView() {
                 data-aos-delay={(idx % 3) * 100}
               >
                 <div className="project-img-holder">
-                  <img src={project.image} alt={project.title} />
+                  <img loading="lazy" decoding="async" src={project.image} alt={project.title} />
                 </div>
                 <div className="project-card-body">
                   <div>

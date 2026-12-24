@@ -4,7 +4,6 @@ export default function Services() {
       className="services-dark-container"
       id="services"
       data-aos="fade-up"
-      data-aos-duration="900"
     >
       <div className="services-header">
         <div>
@@ -21,7 +20,7 @@ export default function Services() {
 
       <div className="services-cards-grid">
         {/* Service Card 1: Website Design */}
-        <div className="dark-service-card" data-aos="fade-up" data-aos-delay="100">
+        <div className="dark-service-card spotlight tilt" data-aos="pop-up" data-aos-delay="100">
           <div>
             <div className="service-card-top">
               <div>
@@ -34,7 +33,7 @@ export default function Services() {
             </div>
 
             <div className="service-card-mockup">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/projects/p (1).webp"
                 alt="Website Design Preview"
                 className="mockup-preview-img"
@@ -58,8 +57,8 @@ export default function Services() {
 
         {/* Service Card 2: Web Development / Redesign (HIGHLIGHTED BLUE) */}
         <div
-          className="dark-service-card highlight-card"
-          data-aos="fade-up"
+          className="dark-service-card highlight-card spotlight tilt"
+          data-aos="pop-up"
           data-aos-delay="200"
         >
           <div>
@@ -74,7 +73,7 @@ export default function Services() {
             </div>
 
             <div className="service-card-mockup">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/projects/p (9).webp"
                 alt="Web Development Preview"
                 className="mockup-preview-img"
@@ -97,7 +96,7 @@ export default function Services() {
         </div>
 
         {/* Service Card 3: Landing Pages & Growth */}
-        <div className="dark-service-card" data-aos="fade-up" data-aos-delay="300">
+        <div className="dark-service-card spotlight tilt" data-aos="pop-up" data-aos-delay="300">
           <div>
             <div className="service-card-top">
               <div>
@@ -110,7 +109,7 @@ export default function Services() {
             </div>
 
             <div className="service-card-mockup">
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/projects/p (10).webp"
                 alt="Landing Page Preview"
                 className="mockup-preview-img"

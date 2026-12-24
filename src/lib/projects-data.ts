@@ -25,7 +25,7 @@ export const caseStudies: CaseStudy[] = [
       "A fast, privacy-first web tool for designers and developers to generate, explore, and export 150+ professional harmonic color palettes with zero server dependencies.",
     category: "Open-Source Web Application",
     clientOrOrg: "TechKreative Open Source",
-    role: "Founder & Lead Developer",
+    role: "Lead Developer",
     timeline: "2025 – Present",
     techStack: ["JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Client-Side Math"],
     overview:
@@ -42,7 +42,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     results:
       "Over 10,000+ palettes generated and adopted across the developer community as an active open-source project.",
-    image: "/images/colormagic-logo.png",
+    image: "/images/colormagic-logo.webp",
     liveUrl: "https://colormagic.techkreative.com",
     isOpenSource: true,
   },
@@ -105,7 +105,7 @@ export const caseStudies: CaseStudy[] = [
       "Modern agency digital platform showcasing full-stack web engineering, digital marketing capabilities, and client growth solutions.",
     category: "Commercial Web Application",
     clientOrOrg: "TechKreative",
-    role: "Co-Founder & CEO",
+    role: "Lead Developer",
     timeline: "2025 – Present",
     techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "SEO Architecture"],
     overview:

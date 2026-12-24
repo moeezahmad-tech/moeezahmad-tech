@@ -67,15 +67,15 @@ export default function Projects() {
       </div>
 
       <div className="projects-grid-modern">
-        {projects.map((project) => (
+        {projects.slice(0, 6).map((project, idx) => (
           <div
             key={project.title}
-            className="project-card-modern"
-            data-aos="fade-up"
-            data-aos-delay={project.delay}
+            className="project-card-modern spotlight tilt"
+            data-aos="pop-up"
+            data-aos-delay={(idx % 3) * 120}
           >
             <div className="project-img-holder">
-              <img src={project.image} alt={project.title} />
+              <img loading="lazy" decoding="async" src={project.image} alt={project.title} />
             </div>
             <div className="project-card-body">
               <div>

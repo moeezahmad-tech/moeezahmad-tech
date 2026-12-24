@@ -2,20 +2,19 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AosInit from "@/components/AosInit";
 import Courses from "@/components/Courses";
 
 export const metadata: Metadata = {
   title: "Experience & Leadership",
   description:
-    "Explore Moeez Ahmad's roles: Software Engineer at SolnetInfo (contributing to WaqtAI & Hisaab AI), Co-Founder & CEO of TechKreative, freelance development, and tech education.",
+    "Explore Moeez Ahmad's roles: Software Engineer at SolnetInfo (contributing to WaqtAI & Hisaab AI), Lead Developer at TechKreative, freelance development, and tech education.",
   alternates: {
     canonical: "/experience",
   },
   openGraph: {
     title: "Experience & Leadership | Moeez Ahmad",
     description:
-      "Software Engineer at SolnetInfo, Co-Founder & CEO of TechKreative, and full-stack AI creator.",
+      "Software Engineer at SolnetInfo, Lead Developer at TechKreative, and full-stack AI creator.",
     url: "/experience",
     type: "profile",
     images: [
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
     creator: "@moeezahmad_tech",
     title: "Experience & Leadership | Moeez Ahmad",
     description:
-      "Software Engineer at SolnetInfo and CEO of TechKreative.",
+      "Software Engineer at SolnetInfo and Lead Developer at TechKreative.",
     images: [
       {
         url: "/images/me.png",
@@ -48,7 +47,7 @@ export const metadata: Metadata = {
 
 const techKreativeTeam = [
   { name: "Tayyaba Khan", role: "Co-Founder & Director", initials: "TK" },
-  { name: "Moeez Ahmad", role: "Co-Founder, CEO & Web Expert", initials: "MA" },
+  { name: "Moeez Ahmad", role: "Lead Developer & Web Expert", initials: "MA" },
   { name: "Muhammad Junaid", role: "Creative Lead", initials: "MJ" },
   { name: "Abdul Mutalib", role: "Full-Stack Developer", initials: "AM" },
   { name: "Asama Rafique", role: "Designer & Media", initials: "AR" },
@@ -93,7 +92,6 @@ const contentThemes = [
 export default function ExperiencePage() {
   return (
     <div className="site-wrapper">
-      <AosInit />
       <Navbar />
 
       <main>
@@ -190,7 +188,7 @@ export default function ExperiencePage() {
               >
                 <div>
                   <h2 style={{ fontSize: "1.45rem", marginBottom: "4px" }}>
-                    Co-Founder / CEO <span style={{ color: "var(--primary-blue)" }}>@ TechKreative</span>
+                    Lead Developer <span style={{ color: "var(--primary-blue)" }}>@ TechKreative</span>
                   </h2>
                   <span style={{ fontSize: "0.9rem", color: "var(--text-muted)" }}>
                     <i className="bi bi-calendar3"></i> June 2025 – Present &bull;{" "}
@@ -201,7 +199,7 @@ export default function ExperiencePage() {
               </div>
 
               <p style={{ fontSize: "0.98rem", color: "var(--text-body)" }}>
-                Co-founded TechKreative alongside Tayyaba Khan as an all-in-one digital partner bridging full-stack web development and strategic digital experiences. Leads technology, AI tool development, and SEO-focused growth initiatives.
+                TechKreative is an all-in-one digital partner bridging full-stack web development and strategic digital experiences. Leads technology, AI tool development, and SEO-focused growth initiatives.
               </p>
 
               <ul style={{ paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", marginTop: "12px" }}>
@@ -234,7 +232,7 @@ export default function ExperiencePage() {
               </tr>
               <tr>
                 <td className="label-cell">Leadership</td>
-                <td className="val-cell">Tayyaba Khan &amp; Moeez Ahmad (Co-Founders)</td>
+                <td className="val-cell">Tayyaba Khan &amp; Moeez Ahmad</td>
               </tr>
               <tr>
                 <td className="label-cell">Track Record</td>

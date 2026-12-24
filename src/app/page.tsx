@@ -10,12 +10,11 @@ import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import AosInit from "@/components/AosInit";
+import TextBand from "@/components/TextBand";
 
 export default function Home() {
   return (
     <div className="site-wrapper">
-      <AosInit />
       <Navbar />
       <main>
         <Hero />
@@ -41,6 +40,7 @@ export default function Home() {
         </section>
 
         <Capabilities />
+        <TextBand />
 
         {/* Projects Showcase with Portfolio Link */}
         <section>
